@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión Académica XYZ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Gestión Académica XYZ</h1>
+    <p>Plataforma web para la administración de estudiantes y cursos</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Registrar estudiante</h2>
+
+      <form id="formEstudiante">
+        <input type="text" id="codigoEstudiante" placeholder="Código" required>
+        <input type="text" id="nombresEstudiante" placeholder="Nombres" required>
+        <input type="text" id="apellidosEstudiante" placeholder="Apellidos" required>
+        <input type="email" id="correoEstudiante" placeholder="Correo" required>
+        <input type="text" id="carreraEstudiante" placeholder="Carrera" required>
+        <button type="submit">Guardar estudiante</button>
+      </form>
+
+      <h3>Lista de estudiantes</h3>
+      <div id="listaEstudiantes" class="lista"></div>
+    </section>
+
+    <section class="card">
+      <h2>Registrar curso</h2>
+
+      <form id="formCurso">
+        <input type="text" id="codigoCurso" placeholder="Código" required>
+        <input type="text" id="nombreCurso" placeholder="Nombre del curso" required>
+        <input type="number" id="creditosCurso" placeholder="Créditos" required>
+        <input type="text" id="docenteCurso" placeholder="Docente" required>
+        <button type="submit">Guardar curso</button>
+      </form>
+
+      <h3>Lista de cursos</h3>
+      <div id="listaCursos" class="lista"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto PA3 - Ingeniería Web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
