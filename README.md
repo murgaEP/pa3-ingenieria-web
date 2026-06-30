@@ -48,6 +48,11 @@ pa3-ingenieria-web
 │   │   └── app.js
 │   ├── .env
 │   └── package.json
+|
+├── frontend
+│   ├── index.html
+│   ├── styles.css
+│   └── script.js
 │
 ├── database
 │   └── script.sql
